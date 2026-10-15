@@ -6,6 +6,6 @@ But most people call me Edu.
 
 🪛 The subjects I'm really interested in almost always involve building things, from assembling and programming my own home automation devices with microcontrollers to building my own furniture.
 
-🧰 I work as a security engineer and I have 10 years of experience in the software industry, designing, programming, reverse engineering, and testing the security of software.
+🧰 I work as a security engineer and I have 10+ years of experience in the software industry, designing, programming, reverse engineering, and testing the security of software.
 
 🆓 I'm passionate about Linux and free software ("free" as in "free speech", not as in "free beer").
